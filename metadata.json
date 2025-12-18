@@ -1,0 +1,5 @@
+{
+  "name": "Dream Character Studio",
+  "description": "An interactive web app for students to design and generate unique characters by choosing specific concepts, art styles, and providing custom descriptions using Gemini's image generation.",
+  "requestFramePermissions": []
+}
